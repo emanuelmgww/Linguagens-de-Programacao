@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-titulo: 'Poppins', sans-serif;
+  --color-titulo: #605951;
+  --font-texto: 'Roboto', sans-serif;
+  --color-texto: #605951;
+  --color-borda: #001f36;
+}
+
+
+img {
+  width: 6rem;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+h1, h2 {
+  font-family: var(--font-titulo);
+  color: var(--color-titulo);
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+p, a, li {
+  font-family: var(--font-texto);
+  color: var(--color-texto);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.sobre {
+  border-bottom: 1px solid var(--color-borda);
+}
+
+.sobre .texto {
+  display: flex;
+  flex-direction: column;
+  padding: 4rem;
+  gap: 1rem;
+  max-width: 60rem;
+  word-wrap: break-word;
+}
+
+.linguagens {
+  display: flex;
+  flex-direction: column;
+  padding: 4rem;
+  gap: 1.5rem;
+  word-wrap: break-word;
+}
+
+.linguagens-area {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.images {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--color-borda);
+}
+
+.linguagem {
+  max-width: 40rem;
+  display: flex;
+  flex-direction: column;
+  border: 0.1rem solid #000;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-borda);
+  height: 4rem;
+}
